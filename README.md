@@ -12,12 +12,14 @@
 ## Projects
 ### Actively Maintained
 - [My website](https://github.com/hazelcaffe/new-website) - outdated !!!
+- [Sekai](https://github.com/hazelcaffe/sekai) - A PJSK themed OSS alternative to products like Grokbot, Muse, Dots, etc.
 - [Wonderhoy Labs](https://github.com/wonderhoy-labs) - A collection of cool software for Android
 - [AS218890](https://bgp.tools/as/218890) - My own ASN!!
 - [Yuri Systems LLC](https://yuri.llc/) - Privacy-first online services for everyone
 - [Aether](https://aetheron.top/) - Good looking webproxy
 
 ### Finished
+- [obsidian-web](https://github.com/hazelcaffe/obsidian-web) - [Obsidian](https://obsidian.md) webport
 - [Veyl](https://github.com/hazelcaffe/Veyl) - A complete and customizable JavaScript and TypeScript obfuscation utility
 - [DLj](https://github.com/hazelcaffe/DLj) - A CLI to download & decrypt PS Vita & PSP games like [PKGj](https://github.com/blastrock/pkgj) 
 - [RokuCLI](https://github.com/hazelcaffe/RokuCLI) - A CLI written in Bash to remotely control a Roku device via its ECP server
