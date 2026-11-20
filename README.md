@@ -23,6 +23,7 @@
 - [Veyl](https://github.com/hazelcaffe/Veyl) - A complete and customizable JavaScript and TypeScript obfuscation utility
 - [DLj](https://github.com/hazelcaffe/DLj) - A CLI to download & decrypt PS Vita & PSP games like [PKGj](https://github.com/blastrock/pkgj) 
 - [RokuCLI](https://github.com/hazelcaffe/RokuCLI) - A CLI written in Bash to remotely control a Roku device via its ECP server
+- [Flux](https://github.com/hazelcaffe/flux) - A Pure-JS Wisp-based HTTP(s) & WS client over Wisp, similar to libcurl.js/epoxy-tls
 - [9flare](https://github.com/hazelcaffe/9flare) - A small (IPv4-only) DDNS client for CloudFlare
 - [DC-Bypass](https://github.com/hazelcaffe/DC-Bypass) - A Chrome extension to bypass [Double Counter](https://doublecounter.gg/) verification
 - [gh2fj](https://github.com/hazelcaffe/gh2fj) - A Node script to mirror GitHub users and/or organizations to a Forgejo server
