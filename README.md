@@ -21,6 +21,7 @@
 
 ### Finished
 - [obsidian-web](https://github.com/hazelcaffe/obsidian-web) - [Obsidian](https://obsidian.md) webport
+- [Iyowa](https://github.com/hazelcaffe/iyowa) - Run [IWAs](https://chromeos.dev/en/web/isolated-web-apps) without the IWA part
 - [Veyl](https://github.com/hazelcaffe/Veyl) - A complete and customizable JavaScript and TypeScript obfuscation utility
 - [DLj](https://github.com/hazelcaffe/DLj) - A CLI to download & decrypt PS Vita & PSP games like [PKGj](https://github.com/blastrock/pkgj) 
 - [RokuCLI](https://github.com/hazelcaffe/RokuCLI) - A CLI written in Bash to remotely control a Roku device via its ECP server
