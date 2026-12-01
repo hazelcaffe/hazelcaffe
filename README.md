@@ -9,17 +9,21 @@
 
 **[joplin](https://soundcloud.com/lexycat2005/joplin) — [heartstrings](https://lexycat.bandcamp.com/album/heartstrings), [lexycat](https://www.youtube.com/@lexycat) (2025)**
 
+## Work
+Here are some things I work on actively!
+- [Solync](https://solync.org/)
+- [Yuri Systems LLC](https://yuri.llc/)
+- [AS218890](https://bgp.tools/as/218890)
+
 ## Projects
 ### Actively Maintained
 - [My website](https://github.com/hazelcaffe/new-website) - outdated !!!
 - [Sekai](https://github.com/hazelcaffe/sekai) - A PJSK themed OSS alternative to products like Grokbot, Muse, Dots, etc.
-- [Neutron](https://github.com/hazelcaffe/Neutron) - Run any Electron app in your browser
-- [Wonderhoy Labs](https://github.com/wonderhoy-labs) - A collection of cool software for Android
-- [AS218890](https://bgp.tools/as/218890) - My own ASN!!
-- [Yuri Systems LLC](https://yuri.llc/) - Privacy-first online services for everyone
-- [Aether](https://aetheron.top/) - Good looking webproxy
+- [Lucy](https://github.com/hazelcaffe/Lucy) - Docker without the Docker. Run any sort of Docker "project" (compose, image, command) without Docker.
 
 ### Finished
+- [Wonderhoy Labs](https://github.com/wonderhoy-labs) - A collection of cool software for Android
+- [Neutron](https://github.com/hazelcaffe/Neutron) - Run any Electron app in your browser
 - [obsidian-web](https://github.com/hazelcaffe/obsidian-web) - [Obsidian](https://obsidian.md) webport
 - [Iyowa](https://github.com/hazelcaffe/iyowa) - Run [IWAs](https://chromeos.dev/en/web/isolated-web-apps) without the IWA part
 - [Veyl](https://github.com/hazelcaffe/Veyl) - A complete and customizable JavaScript and TypeScript obfuscation utility
@@ -35,6 +39,7 @@
 - [Caesar](https://github.com/hazelcaffe/Caesar) - A CLI for working with `asar` archives
 
 ### Unmaintained / Archived
+- [Aether](https://aetheron.top/) - Good looking webproxy
 - [Mars](https://github.com/hazelcaffe/Mars) - A framework for making your own DaaS products like [Kasm](https://kasm.com/)
 - [Fluxis](https://github.com/hazelcaffe/Fluxis) - A Discord selfbot for bridging two groupd DMs together, because the 10 member limit is stupid
 - [10z](https://github.com/hazelcaffe/10z) - A recreation of the Tenzi dice game made for a programming competition
