@@ -19,6 +19,7 @@ Here are some things I work on actively!
 ### Actively Maintained
 - [My website](https://github.com/hazelcaffe/new-website) - outdated !!!
 - [Sekai](https://github.com/hazelcaffe/sekai) - A PJSK themed OSS alternative to products like Grokbot, Muse, Dots, etc.
+- [Jade](https://github.com/hazelcaffe/jade) - An infrastructure as code/config system with support for Linux, Windows, Proxmox, and Docker
 - [Lucy](https://github.com/hazelcaffe/Lucy) - Docker without the Docker. Run any sort of Docker "project" (compose, image, command) without Docker.
 
 ### Finished
