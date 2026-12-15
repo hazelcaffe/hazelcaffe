@@ -17,10 +17,7 @@ Here are some things I work on actively!
 
 ## Projects
 ### Actively Maintained
-- [My website](https://github.com/hazelcaffe/new-website) - outdated !!!
-- [Sekai](https://github.com/hazelcaffe/sekai) - A PJSK themed OSS alternative to products like Grokbot, Muse, Dots, etc.
-- [Jade](https://github.com/hazelcaffe/jade) - An infrastructure as code/config system with support for Linux, Windows, Proxmox, and Docker
-- [Lucy](https://github.com/hazelcaffe/Lucy) - Docker without the Docker. Run any sort of Docker "project" (compose, image, command) without Docker.
+- [My website](https://github.com/hazelcaffe/new-website) - it's cute
 
 ### Finished
 - [Wonderhoy Labs](https://github.com/wonderhoy-labs) - A collection of cool software for Android
@@ -28,6 +25,8 @@ Here are some things I work on actively!
 - [obsidian-web](https://github.com/hazelcaffe/obsidian-web) - [Obsidian](https://obsidian.md) webport
 - [Iyowa](https://github.com/hazelcaffe/iyowa) - Run [IWAs](https://chromeos.dev/en/web/isolated-web-apps) without the IWA part
 - [Veyl](https://github.com/hazelcaffe/Veyl) - A complete and customizable JavaScript and TypeScript obfuscation utility
+- [Jade](https://github.com/hazelcaffe/jade) - An infrastructure as code/config system with support for Linux, Windows, Proxmox, and Docker
+- [Lucy](https://github.com/hazelcaffe/Lucy) - Docker without the Docker. Run any sort of Docker "project" (compose, image, command) without Docker.
 - [DLj](https://github.com/hazelcaffe/DLj) - A CLI to download & decrypt PS Vita & PSP games like [PKGj](https://github.com/blastrock/pkgj) 
 - [RokuCLI](https://github.com/hazelcaffe/RokuCLI) - A CLI written in Bash to remotely control a Roku device via its ECP server
 - [Flux](https://github.com/hazelcaffe/flux) - A Pure-JS Wisp-based HTTP(s) & WS client over Wisp, similar to libcurl.js/epoxy-tls
@@ -40,6 +39,7 @@ Here are some things I work on actively!
 - [Caesar](https://github.com/hazelcaffe/Caesar) - A CLI for working with `asar` archives
 
 ### Unmaintained / Archived
+- [Sekai](https://github.com/hazelcaffe/sekai) - A PJSK themed OSS alternative to products like Grokbot, Muse, Dots, etc.
 - [Aether](https://aetheron.top/) - Good looking webproxy
 - [Mars](https://github.com/hazelcaffe/Mars) - A framework for making your own DaaS products like [Kasm](https://kasm.com/)
 - [Fluxis](https://github.com/hazelcaffe/Fluxis) - A Discord selfbot for bridging two groupd DMs together, because the 10 member limit is stupid
