@@ -21,6 +21,7 @@ Here are some things I work on actively!
 
 ### Finished
 - [Wonderhoy Labs](https://github.com/wonderhoy-labs) - A collection of cool software for Android
+- [EnderMCP](https://github.com/hazelcaffe/endermcp) - An MCP server/mod for Minecraft
 - [Neutron](https://github.com/hazelcaffe/Neutron) - Run any Electron app in your browser
 - [obsidian-web](https://github.com/hazelcaffe/obsidian-web) - [Obsidian](https://obsidian.md) webport
 - [Iyowa](https://github.com/hazelcaffe/iyowa) - Run [IWAs](https://chromeos.dev/en/web/isolated-web-apps) without the IWA part
